@@ -1,7 +1,7 @@
 import express from "express";
-import authRoutes from "routes/auth.routes.ts";
-import messageRoutes from "routes/messages.routes.ts";
-import userRoutes from "routes/user.routes.ts";
+import authRoutes from "./routes/auth.routes.ts";
+import messageRoutes from "./routes/messages.routes.ts";
+import userRoutes from "./routes/user.routes.ts";
 import dotenv from 'dotenv';
 import cors from 'cors';
 
