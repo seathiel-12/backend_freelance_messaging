@@ -10,6 +10,7 @@
     "module": "es2020",
     "target": "es2020",
     "moduleResolution": "node",
+  
     // For nodejs:
     "lib": ["esnext"],
     "types": ["node"],
@@ -44,7 +45,8 @@
     "esModuleInterop": true,
     "allowImportingTsExtensions": true,
     "noEmit": true,
-    "allowJs": true
+    "allowJs": true,
+    "ignoreDeprecations": "6.0"
   },
   "include": ["src"]
 }
