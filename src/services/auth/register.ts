@@ -1,4 +1,4 @@
-import prisma from "../../../prisma/client.js";
+import prisma from "../../prisma/client.js";
 import { hashPassword } from "../../utils/password.ts";
 
 interface RegisterDTO {
